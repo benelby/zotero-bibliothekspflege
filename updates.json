@@ -1,0 +1,18 @@
+{
+    "addons":  {
+                   "bibliothekspflege@benel.local":  {
+                                                         "updates":  [
+                                                                         {
+                                                                             "version":  "1.0.0",
+                                                                             "update_link":  "https://raw.githubusercontent.com/benelby/zotero-bibliothekspflege/main/bibliothekspflege-1.0.0.xpi",
+                                                                             "update_hash":  "sha256:fa5b6e3777b1625e8b69651c77c6234b2aa52e299ee32b617197c756b4f868b1",
+                                                                             "applications":  {
+                                                                                                  "zotero":  {
+                                                                                                                 "strict_min_version":  "7.0"
+                                                                                                             }
+                                                                                              }
+                                                                         }
+                                                                     ]
+                                                     }
+               }
+}
